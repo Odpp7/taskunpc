@@ -1,0 +1,63 @@
+.tarea-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #ccc;
+  transition: transform 0.2s;
+}
+
+.tarea-card:hover {
+  transform: translateX(4px);
+}
+
+.tarea-card.completada {
+  border-left-color: #22c55e;
+  opacity: 0.75;
+}
+
+.tarea-card.pendiente {
+  border-left-color: #f59e0b;
+}
+
+.tarea-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.tarea-titulo {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.tarea-estado {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.estado-completada {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.estado-pendiente {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.tarea-info {
+  display: flex;
+  gap: 20px;
+}
+
+.tarea-materia,
+.tarea-fecha {
+  font-size: 0.85rem;
+  color: #64748b;
+}
