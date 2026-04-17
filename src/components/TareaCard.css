@@ -1,63 +1,116 @@
 .tarea-card {
   background: white;
-  border-radius: 10px;
-  padding: 16px 20px;
-  margin-bottom: 12px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-  border-left: 5px solid #ccc;
-  transition: transform 0.2s;
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border: 1px solid #e8edf5;
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.tarea-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 14px 0 0 14px;
+  background: #f59e0b;
+}
+
+.tarea-card.completada::before {
+  background: #22c55e;
 }
 
 .tarea-card:hover {
-  transform: translateX(4px);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
 }
 
 .tarea-card.completada {
-  border-left-color: #22c55e;
-  opacity: 0.75;
-}
-
-.tarea-card.pendiente {
-  border-left-color: #f59e0b;
+  opacity: 0.7;
+  background: #fafafa;
 }
 
 .tarea-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.tarea-izquierda {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.tarea-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #22c55e;
+  flex-shrink: 0;
+  border-radius: 6px;
 }
 
 .tarea-titulo {
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 700;
   color: #1e293b;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.2s;
+}
+
+.tarea-titulo:hover {
+  color: #1a56db;
+}
+
+.titulo-tachado {
+  text-decoration: line-through;
+  color: #94a3b8;
+  font-weight: 500;
 }
 
 .tarea-estado {
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
   border-radius: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .estado-completada {
   background: #dcfce7;
-  color: #16a34a;
+  color: #15803d;
 }
 
 .estado-pendiente {
   background: #fef3c7;
-  color: #d97706;
+  color: #b45309;
 }
 
 .tarea-info {
   display: flex;
   gap: 20px;
+  padding-left: 34px;
 }
 
 .tarea-materia,
 .tarea-fecha {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: #64748b;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
